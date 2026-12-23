@@ -5,7 +5,7 @@ Ce dossier contient les deux TP :
 - TP ETL : construction d'un entrepôt de données (modèle en étoile) sur les ventes de prestations, avec Apache Hop ;
 - TP OLAP : définition d'un cube sur cet entrepôt et requêtes MDX, exécutées avec Pentaho Mondrian en ligne de commande.
 
-## Membres du groupe :
+## Membres du groupe 
 - Nguyễn Mộng Thanh Nhi
 - Hugues Porchet
 
