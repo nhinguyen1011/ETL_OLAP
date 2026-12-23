@@ -25,7 +25,8 @@ tpETL_OLAP/
 │   ├── DIM_CLIENTS.hpl         pipeline Hop : dimension clients (historisée)
 │   ├── FAITS_VENTES.hpl        pipeline Hop : table des faits
 │   ├── ETL_explain.rtf         notes de travail de l'ETL
-│   └── pipelines_hop.png       capture des trois pipelines Hop exécutés avec succès
+│   ├── pipelines_hop.png       capture des trois pipelines Hop exécutés avec succès
+│   └── Modelisation_explain.pdf explication de la modélisation en étoile
 └── tp/
     ├── schema.xml              schéma du cube "Ventes"
     ├── tp.properties           configuration : schéma + base utilisée
